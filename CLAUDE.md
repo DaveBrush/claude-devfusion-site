@@ -16,7 +16,7 @@ A static website for Devfusion, a software consultancy based in Offenham, Worces
 - `tools.html` — developer tools directory page
 - `cribbage.html` — self-contained two-player cribbage game (P2P via PeerJS/WebRTC); no server required, share a room code between two devices to play
 - `napt-game.html` — self-contained two-player Name/Animal/Place/Thing game (P2P via PeerJS/WebRTC); no server required, share a room code between two devices to play
-- `note-to-chat.html` — converts notes pasted from UpNote (rich text or Markdown) into rich HTML for Teams or WhatsApp markup, with copy buttons and T/W shortcuts; uses marked (cdnjs) for Markdown; runs entirely client-side
+- `note-to-chat.html` — converts notes pasted from UpNote (rich text or Markdown) into rich HTML for Teams or WhatsApp markup, with copy buttons and T/W shortcuts; uses marked (cdnjs) for Markdown; runs entirely client-side. Deliberately styled like the schema tools (DaveBrush/claude-schema-tools: dark default, `html.light` toggle sharing the `schema-explorer-theme` localStorage key, Outfit + JetBrains Mono, `note/chat` mono logo, green accent) rather than the main site, so it has no site nav
 - `aber-app-whats-new.html` — standalone client landing page (Aberystwyth Comedy Festival app "what's new") — see Client project pages below
 - `aber-app-whats-new/images/` — self-hosted screenshots for the above page
 - `df_logo.png` — logo (always use this)
